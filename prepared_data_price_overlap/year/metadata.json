@@ -1,0 +1,15 @@
+{
+  "window": 365,
+  "horizon": 90,
+  "format": "per_sample_csv",
+  "scaling": "none",
+  "value_type": "price",
+  "counts": {
+    "train": 15,
+    "val": 3,
+    "test": 4
+  },
+  "step": 455,
+  "stride": 228,
+  "comment": "Train/val 70% (time ordered) with 50% overlap; test 30% non-overlap."
+}

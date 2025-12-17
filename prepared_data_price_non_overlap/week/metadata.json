@@ -1,0 +1,11 @@
+{
+  "window": 7,
+  "horizon": 1,
+  "format": "per_sample_csv",
+  "scaling": "none",
+  "value_type": "price",
+  "counts": {
+    "all": 845
+  },
+  "step": 8
+}
